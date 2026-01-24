@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import io from 'socket.io-client';
 import { FaAngleDown } from 'react-icons/fa';
@@ -8,7 +8,6 @@ import notification from '../../assests/notificationicon.png';
 import chart from '../../assests/messageicon.png';
 import profile from '../../assests/userprofileicon.png';
 import config from '../../config';
-import { StarOutlined } from '@ant-design/icons';
 
 const socket = io(`${config.backendUrl}`, {
   auth: {
@@ -126,7 +125,7 @@ const UserNavbar = () => {
             <a href="/user">Home</a>
           </li>
           <li className="dropdown">
-            <a onClick={toggleResourcesDropdown}>
+            <a href="#" onClick={(e) => { e.preventDefault(); toggleResourcesDropdown(); }}>
               Resources <FaAngleDown className="down-arrow" />
             </a>
             <ul
@@ -146,7 +145,7 @@ const UserNavbar = () => {
             </ul>
           </li>
           <li className="dropdown">
-            <a onClick={toggleAssignmentsDropdown}>
+            <a href="#" onClick={(e) => { e.preventDefault(); toggleAssignmentsDropdown(); }}>
               Assignments <FaAngleDown className="down-arrow" />
             </a>
             <ul
@@ -222,7 +221,7 @@ const UserNavbar = () => {
             </a>
           </li>
           <li>
-            <a onClick={toggleMobileResourcesDropdown}>
+            <a href="#" onClick={(e) => { e.preventDefault(); toggleMobileResourcesDropdown(); }}>
               Resources <FaAngleDown className="down-arrow" />
             </a>
             {isMobileResourcesOpen && (
@@ -246,7 +245,7 @@ const UserNavbar = () => {
             )}
           </li>
           <li>
-            <a onClick={toggleMobileAssignmentsDropdown}>
+            <a href="#" onClick={(e) => { e.preventDefault(); toggleMobileAssignmentsDropdown(); }}>
               Assignments <FaAngleDown className="down-arrow" />
             </a>
             {isMobileAssignmentsOpen && (
