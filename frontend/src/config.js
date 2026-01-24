@@ -1,6 +1,6 @@
 
 const config = {
-  backendUrl: 'http://localhost:5000'
+  backendUrl: 'https://dev-stack-p3pf.onrender.com'
 };
 
 export default config;
