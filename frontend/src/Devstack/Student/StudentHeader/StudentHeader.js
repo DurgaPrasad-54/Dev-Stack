@@ -184,11 +184,7 @@ const UserNavbar = () => {
 
   // Hamburger and dropdown toggles
   const toggleMobileMenu = () => setMobileMenuOpen(!isMobileMenuOpen);
-  const toggleResourcesDropdown = () => setResourcesDropdownOpen(!isResourcesDropdownOpen);
-  const toggleAssignmentsDropdown = () => setAssignmentsDropdownOpen(!isAssignmentsDropdownOpen);
   const closeMobileMenu = () => setMobileMenuOpen(false);
-  const toggleMobileResourcesDropdown = () => setMobileResourcesOpen(!isMobileResourcesOpen);
-  const toggleMobileAssignmentsDropdown = () => setMobileAssignmentsOpen(!isMobileAssignmentsOpen);
   const toggleProfileDropdown = () => setProfileDropdownOpen(!isProfileDropdownOpen);
 
   const getNotificationIcon = (notification) => {

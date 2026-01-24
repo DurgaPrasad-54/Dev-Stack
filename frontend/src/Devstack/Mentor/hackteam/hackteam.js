@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Search, Users, Trophy, Calendar, MessageSquare, Github, ExternalLink, AlertCircle, Linkedin, Mail } from 'lucide-react';
 import { useHackathon } from '../../Student/context/HackathonContext';
 import './hackteam.css';
+import config from '../../../config';
 
 const MentorHackathonTeams = () => {
   const [hackathons, setHackathons] = useState([]);
@@ -20,7 +21,7 @@ const MentorHackathonTeams = () => {
 
   const [mentorRequestsMap, setMentorRequestsMap] = useState({});
 
-  const API_BASE = 'http://localhost:5000';
+  const API_BASE = config.backendUrl;
 
   const apiCall = async (url, options = {}) => {
     try {

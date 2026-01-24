@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Search, Download, Eye, Filter, Calendar, Users, FileText, Github, ExternalLink, AlertCircle, X, Lock } from 'lucide-react';
 import './hacksubmission.css';
+import config from '../../../config';
 
 const MentorSubmissionDashboard = () => {
   const [submissions, setSubmissions] = useState([]);
@@ -17,8 +18,8 @@ const MentorSubmissionDashboard = () => {
   const [stats, setStats] = useState(null);
   const [mentorId, setMentorId] = useState(localStorage.getItem("mentor"));
 
-  const API_BASE = 'http://localhost:5000/hacksubmission';
-  const HACKATHON_API = 'http://localhost:5000/hackathon';
+  const API_BASE = `${config.backendUrl}/hacksubmission`;
+  const HACKATHON_API = `${config.backendUrl}/hackathon`;
 
   useEffect(() => {
     fetchHackathons();

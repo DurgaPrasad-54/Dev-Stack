@@ -141,7 +141,7 @@ const HackathonsByStatus = () => {
         }, index * 100); // Load each image 100ms apart
       }
     });
-  }, [getImageUrl]);
+  }, []);
 
   const checkRegistrationStatuses = useCallback(async (hackathonsData) => {
     const studentData = localStorage.getItem("student");

@@ -10,7 +10,7 @@ import {
   Space,
   Input,
 } from "antd";
-import { PictureOutlined, FolderOutlined, SearchOutlined } from "@ant-design/icons";
+import { PictureOutlined, FolderOutlined } from "@ant-design/icons";
 import axios from "axios";
 import config from "../../config";
 import "../Admin/Gallery/Gallery.css";

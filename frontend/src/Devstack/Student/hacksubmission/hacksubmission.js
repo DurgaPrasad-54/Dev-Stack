@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Upload, FileText, Github, Link2, Loader2, CheckCircle, AlertCircle, Users, Info, ArrowLeft } from 'lucide-react';
 import './hacksubmission.css';
 import { useHackathon } from '../context/HackathonContext';
+import config from '../../../config';
 
 export default function HackathonSubmissionForm() {
   const [loading, setLoading] = useState(true);
@@ -24,7 +25,7 @@ export default function HackathonSubmissionForm() {
   });
   const [hasDocuments, setHasDocuments] = useState(false);
 
-  const API_URL = 'http://localhost:5000/hacksubmission';
+  const API_URL = `${config.backendUrl}/hacksubmission`;
 
   const { currentHackathonId } = useHackathon();
   const studentId = localStorage.getItem("student");

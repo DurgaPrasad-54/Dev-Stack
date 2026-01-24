@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import './roomallocation.css';
+import config from '../../../config';
 
-const API_BASE = 'http://localhost:5000/roomallocation'; // Replace with your actual config
-const BACKEND_URL = 'http://localhost:5000'; // Replace with your actual config
+const API_BASE = `${config.backendUrl}/roomallocation`; // Replace with your actual config
+const BACKEND_URL = config.backendUrl; // Replace with your actual config
 
 const RoomAllocationTable = () => {
   const [scheduleData, setScheduleData] = useState(null);

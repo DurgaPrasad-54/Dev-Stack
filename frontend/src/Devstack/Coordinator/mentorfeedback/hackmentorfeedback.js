@@ -4,7 +4,6 @@ import config from '../../../config';
 import './hackmentorfeedback.css';
 
 // API Base URLs using config
-const API_BASE = `${config.backendUrl}/studenthackteam`;
 const API_BASEs = `${config.backendUrl}/hackmentorfeedback`;
 const API_HACKATHON = `${config.backendUrl}/hackathon`;
 

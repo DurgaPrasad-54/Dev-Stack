@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Upload, Video, FileText, Link, ArrowLeft, Eye, Download, Clock, Check, X, Edit, Trash2, Save } from 'lucide-react';
+import { Video, FileText, Link, ArrowLeft, Eye, Download, Clock, Check, X, Edit, Trash2, Save } from 'lucide-react';
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import './HackMentorResource.css';

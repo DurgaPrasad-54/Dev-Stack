@@ -13,7 +13,6 @@ const AdminRoomAllocationBatch = () => {
   const [page, setPage] = useState(1);
   const [totalPages, setTotalPages] = useState(1);
   const [loading, setLoading] = useState(false);
-  const [updatingId, setUpdatingId] = useState(null);
   const [error, setError] = useState('');
   const [counts, setCounts] = useState({ all: 0, pending: 0, approved: 0, rejected: 0 });
   
@@ -30,9 +29,6 @@ const AdminRoomAllocationBatch = () => {
   
   // Search state for filtering table
   const [searchTerm, setSearchTerm] = useState('');
-  
-  // Debounce timer ref
-  const searchTimerRef = useRef(null);
 
   // Fetch hackathons
   const fetchHackathons = async () => {

@@ -19,6 +19,7 @@ import {
   Empty,
   Divider,
 } from "antd";
+import config from '../../../config';
 import {
   TrophyOutlined,
   TeamOutlined,
@@ -52,7 +53,7 @@ const AllTeamsProgressPage = () => {
   const [sortBy, setSortBy] = useState("progress");
   const [sortOrder, setSortOrder] = useState("desc");
 
-  const API_URL = "http://localhost:5000";
+  const API_URL = config.backendUrl;
   const token = localStorage.getItem("token");
 
   const branches = [
@@ -67,7 +68,7 @@ const AllTeamsProgressPage = () => {
 
   useEffect(() => {
     fetchHackathons();
-  }, [fetchHackathons]);
+  }, []);
 
   useEffect(() => {
     if (selectedHackathon) {

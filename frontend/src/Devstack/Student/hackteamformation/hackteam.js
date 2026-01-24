@@ -1,9 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Star, X, Send, Loader2, CheckCircle, AlertCircle, User, Mail, Github, Linkedin } from 'lucide-react';
+import config from '../../../config';
 
-const API_BASE = 'http://localhost:5000/studenthackteam';
-const API_BASEs = 'http://localhost:5000/hackmentorfeedback';
+const API_BASE = `${config.backendUrl}/studenthackteam`;
+const API_BASEs = `${config.backendUrl}/hackmentorfeedback`;
 
 const authHeaders = () => ({
   headers: { Authorization: `Bearer ${localStorage.getItem('token')}` }

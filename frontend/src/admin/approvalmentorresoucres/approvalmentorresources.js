@@ -272,7 +272,7 @@ const AdminApprovalDashboard = () => {
 
   // Helper functions for file URLs
   const getBackendUrl = () => {
-    return config.backendUrl || 'http://localhost:5000';
+    return config.backendUrl;
   };
 
   const getPDFDownloadUrl = (requestId, view = false) =>

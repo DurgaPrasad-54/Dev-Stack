@@ -7,7 +7,6 @@ import {
   Plus, 
   Edit3, 
   Trash2, 
-  Eye,
   Save,
   X,
   AlertCircle,
@@ -55,7 +54,7 @@ const EventManagement = () => {
   useEffect(() => {
     fetchEvents();
     fetchTeams();
-  }, [fetchEvents, fetchTeams]);
+  }, []);
 
   const fetchEvents = async () => {
     try {

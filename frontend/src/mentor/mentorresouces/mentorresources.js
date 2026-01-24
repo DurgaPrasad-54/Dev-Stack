@@ -15,6 +15,7 @@ import {
   Clock,
   XCircle
 } from 'lucide-react';
+import config from '../../config';
 
 import '../mentorresouces/mentorresources.css';
 
@@ -33,7 +34,7 @@ const MentorResourcesDashboard = () => {
 
   const mentorId = localStorage.getItem('mentorId') || localStorage.getItem('mentor');
   const token = localStorage.getItem('token');
-  const API_BASE = 'http://localhost:5000/mentorresources';
+  const API_BASE = `${config.backendUrl}/mentorresources`;
 
   const [formData, setFormData] = useState({
     requestType: 'item',
@@ -339,7 +340,7 @@ const MentorResourcesDashboard = () => {
     }
   };
 
-  const getBackendUrl = () => 'http://localhost:5000';
+  const getBackendUrl = () => config.backendUrl;
 
   const getPDFDownloadUrl = (requestId, view = false) =>
     `${getBackendUrl()}/mentorresources/download/pdf/${requestId}${view ? '?view=1' : ''}`;

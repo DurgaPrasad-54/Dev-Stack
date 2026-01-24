@@ -109,7 +109,7 @@ const UserNavbar = () => {
         <ul className="nav-links">
           <li><a href="/mentor">Home</a></li>
           <li className="dropdown" onClick={toggleResourcesDropdown}>
-            <a>Resources <FaAngleDown className="down-arrow" /></a>
+            <button className="dropdown-trigger">Resources <FaAngleDown className="down-arrow" /></button>
             {isResourcesDropdownOpen && (
               <ul className="user-dropdown-menu">
                 <a href="/mentor/videos"><li>Videos</li></a>
@@ -153,7 +153,7 @@ const UserNavbar = () => {
         <ul className="mobile-menu">
           <li><a href="/user" onClick={closeMobileMenu}>Home</a></li>
           <li onClick={toggleMobileResourcesDropdown}>
-            <a>Resources <FaAngleDown className="down-arrow" /></a>
+            <button className="dropdown-trigger">Resources <FaAngleDown className="down-arrow" /></button>
             {isMobileResourcesOpen && (
               <ul className="mobile-dropdown-menu">
                 <li><a href="/mentor/videos" onClick={closeMobileMenu}>Videos</a></li>

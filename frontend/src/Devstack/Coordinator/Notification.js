@@ -1,11 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import { Typography, message } from 'antd';
+import { message } from 'antd';
 import io from 'socket.io-client';
 import config from '../../config';
 import './hackathonnotification.css';
 import { toast, ToastContainer } from "react-toastify";
-
-const { Title } = Typography;
 
 const HackathonNotifications = () => {
   const [notifications, setNotifications] = useState([]);

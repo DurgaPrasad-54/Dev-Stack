@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { useHackathon } from '../context/HackathonContext';
+import config from '../../../config';
 
-const API_BASE = 'http://localhost:5000/roomallocation';
+const API_BASE = `${config.backendUrl}/roomallocation`;
 
 const RoomAllocationTable = () => {
   const [scheduleData, setScheduleData] = useState(null);

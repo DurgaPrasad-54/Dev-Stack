@@ -11,11 +11,9 @@ const UserRoomAllocationBatch = () => {
   const coordinatorCollege = localStorage.getItem("coordinatordetails") || '';
   
   const [hackathons, setHackathons] = useState([]);
-  console.log(hackathons)
   const [selectedHackathon, setSelectedHackathon] = useState('');
   const [mentors, setMentors] = useState([]);
   const [allocations, setAllocations] = useState([]);
-  const [batches, setBatches] = useState([]);
   const [hackathonBatches, setHackathonBatches] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -45,7 +43,7 @@ const UserRoomAllocationBatch = () => {
         ]);
         
         setHackathons(hackRes.data.data);
-        setBatches(batchRes.data.data);
+        setHackathonBatches(batchRes.data.data);
       } catch (err) {
         console.error('Error fetching initial data:', err);
         setError('Failed to load initial data');
@@ -188,7 +186,7 @@ const UserRoomAllocationBatch = () => {
         toast.success('Batch created successfully!');
       }
       const batchRes = await axios.get(`${config.backendUrl}/roomallocation/user/${submittedBy}`);
-      setBatches(batchRes.data.data);
+      setHackathonBatches(batchRes.data.data);
       if (selectedHackathon) {
         const res = await axios.get(`${config.backendUrl}/roomallocation/hackathon/${selectedHackathon}`);
         setHackathonBatches(res.data.data);
@@ -232,7 +230,7 @@ const UserRoomAllocationBatch = () => {
       setSuccess('Batch deleted successfully!');
       toast.success('Batch deleted successfully!');
       const batchRes = await axios.get(`${config.backendUrl}/roomallocation/user/${submittedBy}`);
-      setBatches(batchRes.data.data);
+      setHackathonBatches(batchRes.data.data);
       if (selectedHackathon) {
         const res = await axios.get(`${config.backendUrl}/roomallocation/hackathon/${selectedHackathon}`);
         setHackathonBatches(res.data.data);

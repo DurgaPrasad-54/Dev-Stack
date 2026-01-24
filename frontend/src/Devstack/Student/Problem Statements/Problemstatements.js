@@ -26,8 +26,9 @@ import {
 } from "@ant-design/icons";
 import { useHackathon } from "../context/HackathonContext";
 import "./Problemstatements.css";
+import config from '../../../config';
 
-const { Title, Text, Paragraph } = Typography;
+const { Title, Paragraph } = Typography;
 
 const TeamProblemStatementsPage = () => {
   const [loading, setLoading] = useState(false);
@@ -42,7 +43,7 @@ const TeamProblemStatementsPage = () => {
   const [hackathonUpcoming, setHackathonUpcoming] = useState(false);
   const [notRegistered, setNotRegistered] = useState(false);
 
-  const API_URL = "http://localhost:5000";
+  const API_URL = config.backendUrl;
   const token = localStorage.getItem("token");
 
   // Get userId from localStorage

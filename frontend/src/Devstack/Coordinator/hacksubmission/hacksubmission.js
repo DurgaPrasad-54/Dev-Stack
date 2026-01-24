@@ -21,8 +21,7 @@ const CoordinatorSubmissionDashboard = () => {
   
   const [coordinatorYear] = useState(localStorage.getItem('coordinatoryear') || '');
   const [coordinatorCollege] = useState(localStorage.getItem('coordinatordetails') || '');
-  const [coordinatorId, setCoordinatorId] = useState(localStorage.getItem('coordinatorid') || null);
-  const [useCoordinatorRoutes, setUseCoordinatorRoutes] = useState(false);
+  const [coordinatorId] = useState(localStorage.getItem('coordinatorId') || '');
   
   // API base URL using config
   const API_BASE = `${config.backendUrl}/hacksubmission`;

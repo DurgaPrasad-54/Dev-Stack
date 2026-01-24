@@ -71,7 +71,7 @@ const ResourcePage = () => {
     if (activeSection === 'items') {
       fetchApprovedItems();
     }
-  }, [activeSection, fetchApprovedFolders, fetchApprovedVideoFolders, fetchApprovedItems]);
+  }, [activeSection]);
 
   const fetchApprovedVideoFolders = async () => {
     const token = getAuthToken();

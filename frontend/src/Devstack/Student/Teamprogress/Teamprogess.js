@@ -12,12 +12,10 @@ import {
   Input,
   Alert,
   Tag,
-  Statistic,
   Space,
-  Tooltip,
   Empty,
-  Divider,
 } from "antd";
+import config from '../../../config';
 import {
   CheckCircleOutlined,
   ClockCircleOutlined,
@@ -59,7 +57,7 @@ const TeamProgressPage = () => {
   const [editPercentage, setEditPercentage] = useState(0);
   const [editDescription, setEditDescription] = useState("");
 
-  const API_URL = "http://localhost:5000";
+  const API_URL = config.backendUrl;
   const token = localStorage.getItem("token");
   
   const userIdRaw = localStorage.getItem("student") || localStorage.getItem("userId");

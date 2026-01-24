@@ -85,21 +85,22 @@ const CertificateManagement = () => {
     }
   };
 
-  const handleViewCertificates = async (hackathon) => {
-    try {
-      setSelectedHackathon(hackathon);
-      setLoading(true);
-      const response = await axios.get(`${config.backendUrl}/hackcertificates/hackathon/${hackathon._id}`);
-      if (response.data.success) {
-        setCertificates(response.data.certificates);
-        setViewMode('certificates');
-      }
-    } catch (err) {
-      message.error('Failed to fetch certificates');
-    } finally {
-      setLoading(false);
-    }
-  };
+  // Unused function - kept for potential future use
+  // const handleViewCertificates = async (hackathon) => {
+  //   try {
+  //     setSelectedHackathon(hackathon);
+  //     setLoading(true);
+  //     const response = await axios.get(`${config.backendUrl}/hackcertificates/hackathon/${hackathon._id}`);
+  //     if (response.data.success) {
+  //       setCertificates(response.data.certificates);
+  //       setViewMode('certificates');
+  //     }
+  //   } catch (err) {
+  //     message.error('Failed to fetch certificates');
+  //   } finally {
+  //     setLoading(false);
+  //   }
+  // };
 
   const handleDeleteCertificates = async (hackathonId) => {
     if (!window.confirm('Are you sure you want to delete all certificates for this hackathon? This action cannot be undone.')) {

@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
+import config from '../../../config';
 
-const API_BASE = 'http://localhost:5000'; // Replace with your actual config
-const BACKEND_URL = 'http://localhost:5000'; // Replace with your actual config
+const API_BASE = config.backendUrl; // Replace with your actual config
+const BACKEND_URL = config.backendUrl; // Replace with your actual config
 
 const MentorSchedule = () => {
   const [schedules, setSchedules] = useState([]);

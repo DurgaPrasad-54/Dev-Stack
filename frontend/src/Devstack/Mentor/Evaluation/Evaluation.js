@@ -30,7 +30,6 @@ import {
   CheckCircleOutlined,
   ClockCircleOutlined,
   LineChartOutlined,
-  WarningOutlined,
   FileTextOutlined,
   GlobalOutlined,
   FilePdfOutlined,

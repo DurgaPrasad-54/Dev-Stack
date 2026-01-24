@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
-import { Search, Filter, Star, TrendingUp, Users, Award, ChevronRight, Mail, User } from 'lucide-react';
+import { Search, Filter, Star, TrendingUp, Users, Award, ChevronRight, Mail } from 'lucide-react';
 import './mentorsfeedback.css';
+import config from '../../../config';
 
 // API Base URLs
-const API_BASE = 'http://localhost:5000/studenthackteam';
-const API_BASEs = 'http://localhost:5000/hackmentorfeedback';
-const API_HACKATHON = 'http://localhost:5000/hackathon';
+const API_BASEs = `${config.backendUrl}/hackmentorfeedback`;
+const API_HACKATHON = `${config.backendUrl}/hackathon`;
 
 export default function MentorFeedbackDashboard() {
   const [hackathons, setHackathons] = useState([]);
@@ -404,7 +404,7 @@ export default function MentorFeedbackDashboard() {
                     </div>
                   ) : filteredMentors.length === 0 ? (
                     <div className="mentor-feedback__empty-state">
-                      <User className="mentor-feedback__empty-icon" />
+                      <Users className="mentor-feedback__empty-icon" />
                       <p className="mentor-feedback__empty-text">No mentors found</p>
                     </div>
                   ) : (
