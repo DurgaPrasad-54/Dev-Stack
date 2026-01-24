@@ -113,7 +113,7 @@ const ChatApp = () => {
 
     useEffect(() => {
         fetchChats();
-    }, []);
+    }, [fetchChats]);
 
     const fetchChats = async () => {
         try {

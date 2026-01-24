@@ -62,7 +62,7 @@ const UserNavbar = () => {
     return () => {
       socket.off('newNotification');
     };
-  }, []);
+  }, [fetchInitialNotifications]);
 
   const handleNotificationClick = async () => {
     navigate('/user/notifications');
@@ -91,17 +91,29 @@ const UserNavbar = () => {
   };
 
   const toggleMobileMenu = () => setMobileMenuOpen(!isMobileMenuOpen);
-  const toggleResourcesDropdown = () =>
-    setResourcesDropdownOpen(!isResourcesDropdownOpen);
-  const toggleAssignmentsDropdown = () =>
-    setAssignmentsDropdownOpen(!isAssignmentsDropdownOpen);
   const closeMobileMenu = () => setMobileMenuOpen(false);
-  const toggleMobileResourcesDropdown = () =>
-    setMobileResourcesOpen(!isMobileResourcesOpen);
-  const toggleMobileAssignmentsDropdown = () =>
-    setMobileAssignmentsOpen(!isMobileAssignmentsOpen);
   const toggleProfileDropdown = () =>
     setProfileDropdownOpen(!isProfileDropdownOpen);
+
+  const handleResourcesClick = (e) => {
+    e.preventDefault();
+    setResourcesDropdownOpen(!isResourcesDropdownOpen);
+  };
+
+  const handleAssignmentsClick = (e) => {
+    e.preventDefault();
+    setAssignmentsDropdownOpen(!isAssignmentsDropdownOpen);
+  };
+
+  const handleMobileResourcesClick = (e) => {
+    e.preventDefault();
+    setMobileResourcesOpen(!isMobileResourcesOpen);
+  };
+
+  const handleMobileAssignmentsClick = (e) => {
+    e.preventDefault();
+    setMobileAssignmentsOpen(!isMobileAssignmentsOpen);
+  };
 
   return (
     <nav className="user-navbar">
@@ -125,7 +137,7 @@ const UserNavbar = () => {
             <a href="/user">Home</a>
           </li>
           <li className="dropdown">
-            <a href="#" onClick={(e) => { e.preventDefault(); toggleResourcesDropdown(); }}>
+            <a href="#resources" onClick={handleResourcesClick}>
               Resources <FaAngleDown className="down-arrow" />
             </a>
             <ul
@@ -145,7 +157,7 @@ const UserNavbar = () => {
             </ul>
           </li>
           <li className="dropdown">
-            <a href="#" onClick={(e) => { e.preventDefault(); toggleAssignmentsDropdown(); }}>
+            <a href="#assignments" onClick={handleAssignmentsClick}>
               Assignments <FaAngleDown className="down-arrow" />
             </a>
             <ul
@@ -221,7 +233,7 @@ const UserNavbar = () => {
             </a>
           </li>
           <li>
-            <a href="#" onClick={(e) => { e.preventDefault(); toggleMobileResourcesDropdown(); }}>
+            <a href="#mobile-resources" onClick={(e) => { e.preventDefault(); handleMobileResourcesClick(e); }}>
               Resources <FaAngleDown className="down-arrow" />
             </a>
             {isMobileResourcesOpen && (
@@ -245,7 +257,7 @@ const UserNavbar = () => {
             )}
           </li>
           <li>
-            <a href="#" onClick={(e) => { e.preventDefault(); toggleMobileAssignmentsDropdown(); }}>
+            <a href="#mobile-assignments" onClick={(e) => { e.preventDefault(); handleMobileAssignmentsClick(e); }}>
               Assignments <FaAngleDown className="down-arrow" />
             </a>
             {isMobileAssignmentsOpen && (

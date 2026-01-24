@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Layout} from 'antd';
 import { useNavigate } from 'react-router-dom';
 import {
-  LockOutlined,         
+  // LockOutlined,         
   CheckCircleOutlined,     
   CloudUploadOutlined,       
   PlusOutlined,              
@@ -11,7 +11,7 @@ import {
   SwapOutlined,              
   ApartmentOutlined,         
   CalendarOutlined,         
-  PieChartOutlined,         
+  // PieChartOutlined,         
   PictureOutlined,
   StarOutlined,              
   BellOutlined,              

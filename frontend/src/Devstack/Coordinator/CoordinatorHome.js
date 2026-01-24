@@ -12,7 +12,7 @@ import {
   HomeOutlined,
   CheckSquareOutlined,
   UserSwitchOutlined,
-  LoadingOutlined
+  // LoadingOutlined
 } from '@ant-design/icons';
 
 // Cache duration in milliseconds (5 minutes)

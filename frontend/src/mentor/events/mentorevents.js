@@ -55,7 +55,7 @@ const EventManagement = () => {
   useEffect(() => {
     fetchEvents();
     fetchTeams();
-  }, []);
+  }, [fetchEvents, fetchTeams]);
 
   const fetchEvents = async () => {
     try {

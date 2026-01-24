@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Plus, Edit, Trash2, Eye, Calendar, Clock, Users, Search, Filter, ChevronDown, ChevronRight } from 'lucide-react';
+import { Plus, Edit, Trash2, Eye, Search, Filter, Calendar } from 'lucide-react';
 import { ConsoleSqlOutlined } from '@ant-design/icons';
 import './schedule.css';
 

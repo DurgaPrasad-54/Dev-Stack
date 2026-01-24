@@ -110,8 +110,7 @@ const PublicGallery = () => {
           color: 'rgba(255, 255, 255, 0.9)', 
           fontSize: '16px',
           display: 'block',
-          marginTop: '8px',
-          color:'black'
+          marginTop: '8px'
         }}>
           Explore amazing moments from our hackathon events
         </Text>
@@ -398,7 +397,6 @@ const PublicGallery = () => {
                         </Title>
                         <Text type="secondary" style={{ 
                           fontSize: '13px',
-                          display: 'block',
                           overflow: 'hidden',
                           textOverflow: 'ellipsis',
                           display: '-webkit-box',

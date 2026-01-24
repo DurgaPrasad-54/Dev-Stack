@@ -12,7 +12,7 @@ import {
   FileTextOutlined,
   BarChartOutlined,
   FormOutlined,
-  LoadingOutlined
+  // LoadingOutlined
 } from '@ant-design/icons';
 
 const MentorHome = () => {

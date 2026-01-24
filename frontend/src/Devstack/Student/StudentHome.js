@@ -14,7 +14,7 @@ import {
   CloudUploadOutlined,
   BarChartOutlined,
   FireOutlined,
-  LoadingOutlined
+  // LoadingOutlined
 } from '@ant-design/icons';
 
 const StudentHome = () => {

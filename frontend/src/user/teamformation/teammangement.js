@@ -412,7 +412,6 @@ const deleteRequests = async () => {
         
         const data = await response.json();
         return data.message;
-        console.log("deleted",data)
     } catch (error) {
         console.error('Error deleting requests:', error);
         throw error;

@@ -7,7 +7,7 @@ import {
   SearchOutlined,
   TeamOutlined,
   UserOutlined,
-  CodeOutlined,
+  // CodeOutlined,
   CrownOutlined,
   CloseCircleOutlined,
   LoadingOutlined,

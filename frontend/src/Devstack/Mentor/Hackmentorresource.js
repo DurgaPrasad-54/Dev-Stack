@@ -673,6 +673,7 @@ const HackMentorResource = () => {
                 {item.videoLink ? (
                   item.videoLink.includes('youtube.com') || item.videoLink.includes('youtu.be') ? (
                     <iframe
+                      title="Resource Video Player"
                       width="100%"
                       height="450"
                       src={item.videoLink.replace('watch?v=', 'embed/').replace('youtu.be/', 'youtube.com/embed/')}

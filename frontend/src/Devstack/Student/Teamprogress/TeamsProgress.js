@@ -67,7 +67,7 @@ const AllTeamsProgressPage = () => {
 
   useEffect(() => {
     fetchHackathons();
-  }, []);
+  }, [fetchHackathons]);
 
   useEffect(() => {
     if (selectedHackathon) {

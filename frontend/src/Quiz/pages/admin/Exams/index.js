@@ -133,7 +133,7 @@ function Exams() {
 
   useEffect(() => {
     getExamsData();
-  }, []);
+  }, [getExamsData]);
 
   return (
     <div className="exams-container">

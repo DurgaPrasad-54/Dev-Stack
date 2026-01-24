@@ -89,7 +89,6 @@ export const getUserInfo = async (payload) => {
       payload
     );
     return response.data;
-    console.log("User info response:", response.data);
   } catch (error) {
     return error.response.data;
   }

@@ -86,7 +86,7 @@ function Home() {
 
   useEffect(() => {
     getExams();
-  }, []);
+  }, [getExams]);
 
   useEffect(() => {
     if (location.state && location.state.result && !localStorage.getItem("resultShown")) {

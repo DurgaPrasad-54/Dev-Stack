@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
-import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
+// import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import Image from '../../assests/Ellipse 11.png';
 import './mentorprofile.css';
 import config from '../../config';

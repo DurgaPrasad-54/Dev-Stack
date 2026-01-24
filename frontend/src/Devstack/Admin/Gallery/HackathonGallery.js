@@ -631,10 +631,9 @@ const HackathonGallery = () => {
                         </Title>
                         <Text type="secondary" style={{ 
                           fontSize: 'clamp(11px, 2.5vw, 13px)',
-                          display: 'block',
+                          display: '-webkit-box',
                           overflow: 'hidden',
                           textOverflow: 'ellipsis',
-                          display: '-webkit-box',
                           WebkitLineClamp: 2,
                           WebkitBoxOrient: 'vertical',
                           lineHeight: '1.5',

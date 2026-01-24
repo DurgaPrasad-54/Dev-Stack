@@ -16,8 +16,8 @@ import {
   TrophyOutlined,
   TeamOutlined,
   UserOutlined,
-  CloseCircleOutlined,
-  CheckCircleOutlined,
+  // CloseCircleOutlined,
+  // CheckCircleOutlined,
   LoadingOutlined
 } from '@ant-design/icons';
 

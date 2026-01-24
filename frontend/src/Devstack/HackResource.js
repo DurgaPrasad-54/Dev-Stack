@@ -71,7 +71,7 @@ const ResourcePage = () => {
     if (activeSection === 'items') {
       fetchApprovedItems();
     }
-  }, [activeSection]);
+  }, [activeSection, fetchApprovedFolders, fetchApprovedVideoFolders, fetchApprovedItems]);
 
   const fetchApprovedVideoFolders = async () => {
     const token = getAuthToken();
@@ -290,6 +290,7 @@ const ResourcePage = () => {
             <div>
               {selectedVideo.videoLink.includes('youtube.com') || selectedVideo.videoLink.includes('youtu.be') ? (
                 <iframe
+                  title="Video Player"
                   width="800"
                   height="450"
                   src={selectedVideo.videoLink.replace('watch?v=', 'embed/').replace('youtu.be/', 'youtube.com/embed/')}
@@ -506,7 +507,7 @@ const ResourcePage = () => {
                     </div>
                     {token && (
                       <a
-                        href="#"
+                        href="#download"
                         className="resource-note-download"
                         onClick={(e) => {
                           e.preventDefault();
